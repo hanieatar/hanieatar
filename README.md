@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Hanie Attar
 
-<!--
-**hanieatar/hanieatar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cellular & molecular biologist | Healthcare content & CRM specialist | Transitioning to Computer Engineering & IT**
 
-Here are some ideas to get you started:
+I am building an interdisciplinary path that connects biology and healthcare with computing, data, and digital health. My background is in cellular and molecular biology, and I have worked in healthcare digital content, social media, CRM, and campaign strategy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am working toward
+
+- Preparing for a master's degree in Computer Engineering / Information Technology
+- Learning Python, data structures, algorithms, and data analysis
+- Exploring bioinformatics, health data, and digital health
+- Building small, well-documented projects that show real progress
+
+## Background
+
+- BSc in Cellular and Molecular Biology
+- Healthcare digital content and CRM experience
+- Content strategy, campaign planning, and audience analysis
+- Tools I have used professionally include WordPress, Didar CRM, Photoshop, Premiere, and Illustrator
+
+## Currently learning
+
+`Python` · `Data Structures` · `Algorithms` · `Data Analysis` · `Bioinformatics` · `Digital Health`
+
+## Connect with me
+
+- LinkedIn: [linkedin.com/in/hanieatar](https://www.linkedin.com/in/hanieatar)
+- Location: Tehran, Iran
+
+> This profile is a work in progress. I am documenting my transition step by step, with projects added as they are completed and tested.
