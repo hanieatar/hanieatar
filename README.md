@@ -18,6 +18,10 @@ I am building an interdisciplinary path that connects biology and healthcare wit
 - Content strategy, campaign planning, and audience analysis
 - Tools I have used professionally include WordPress, Didar CRM, Photoshop, Premiere, and Illustrator
 
+## Featured project
+
+- **[Healthcare CRM Funnel Analyzer](https://github.com/hanieatar/healthcare-crm-funnel-analyzer)** — a Python/pandas project that analyzes a healthcare CRM lead funnel: conversion by channel, the relationship between first-response time and appointment booking, and overdue follow-ups. Built on synthetic sample data, with charts, a written report, and unit tests.
+
 ## Currently learning
 
 `Python` · `Data Structures` · `Algorithms` · `Data Analysis` · `Bioinformatics` · `Digital Health`
