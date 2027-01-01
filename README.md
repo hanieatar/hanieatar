@@ -8,7 +8,7 @@ I am building an interdisciplinary path that connects biology and healthcare wit
 
 - Preparing for a master's degree in Computer Engineering / Information Technology
 - Learning Python, data structures, algorithms, and data analysis
-- Exploring bioinformatics, health data, and digital health
+- Exploring health data and digital health
 - Building small, well-documented projects that show real progress
 
 ## Background
@@ -24,7 +24,7 @@ I am building an interdisciplinary path that connects biology and healthcare wit
 
 ## Currently learning
 
-`Python` · `Data Structures` · `Algorithms` · `Data Analysis` · `Bioinformatics` · `Digital Health`
+`Python` · `Data Structures` · `Algorithms` · `Data Analysis` · `Digital Health`
 
 ## Connect with me
 
